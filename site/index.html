@@ -1,11 +1,15 @@
 
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="es" class="no-js">
   <head>
     
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
+        <meta name="description" content="Documentación completa de un proyecto Android básico en Kotlin">
+      
+      
+        <meta name="author" content="Estudiante PMDM">
       
       
       
@@ -18,11 +22,14 @@
     
     
       
-        <title>Ejercicio 01</title>
+        <title>Documentación Proyecto Android - Hola Mundo</title>
       
     
     
       <link rel="stylesheet" href="assets/stylesheets/main.342714a4.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.06af60db.min.css">
       
       
 
@@ -36,8 +43,8 @@
         
         
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
-        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CFira+Code:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Fira Code"}</style>
       
     
     
@@ -51,7 +58,14 @@
   </head>
   
   
-    <body dir="ltr">
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="orange">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
@@ -60,8 +74,8 @@
     <div data-md-component="skip">
       
         
-        <a href="#ejercicio-1" class="md-skip">
-          Skip to content
+        <a href="#documentacion-proyecto-android-hola-mundo" class="md-skip">
+          Saltar a contenido
         </a>
       
     </div>
@@ -72,11 +86,9 @@
     
       
 
-  
-
-<header class="md-header md-header--shadow" data-md-component="header">
-  <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="." title="Ejercicio 01" class="md-header__button md-logo" aria-label="Ejercicio 01" data-md-component="logo">
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href="." title="Documentación Proyecto Android - Hola Mundo" class="md-header__button md-logo" aria-label="Documentación Proyecto Android - Hola Mundo" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -90,7 +102,7 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            Ejercicio 01
+            Documentación Proyecto Android - Hola Mundo
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -102,6 +114,32 @@
         </div>
       </div>
     </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="orange"  aria-label="Cambiar a modo oscuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo oscuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="orange"  aria-label="Cambiar a modo claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
     
     
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
@@ -118,16 +156,21 @@
   <label class="md-search__overlay" for="__search"></label>
   <div class="md-search__inner" role="search">
     <form class="md-search__form" name="search">
-      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
       <label class="md-search__icon md-icon" for="__search">
         
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
         
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
       </label>
-      <nav class="md-search__options" aria-label="Search">
+      <nav class="md-search__options" aria-label="Buscar">
         
-        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Compartir" aria-label="Compartir" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
           
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
         </button>
@@ -138,7 +181,7 @@
       <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
         <div class="md-search-result" data-md-component="search-result">
           <div class="md-search-result__meta">
-            Initializing search
+            Inicializando búsqueda
           </div>
           <ol class="md-search-result__list" role="presentation"></ol>
         </div>
@@ -158,6 +201,93 @@
       
         
           
+            
+<nav class="md-tabs" aria-label="Pestañas" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+    
+  
+  
+    <li class="md-tabs__item md-tabs__item--active">
+      <a href="." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Inicio
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="android/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Estructura del Proyecto
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="graddle/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Sistema Gradle
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="recursos/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Recursos y Assets
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
         
       
       <main class="md-main" data-md-component="main">
@@ -171,16 +301,18 @@
                     
 
 
+  
 
-<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navegación" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="." title="Ejercicio 01" class="md-nav__button md-logo" aria-label="Ejercicio 01" data-md-component="logo">
+    <a href="." title="Documentación Proyecto Android - Hola Mundo" class="md-nav__button md-logo" aria-label="Documentación Proyecto Android - Hola Mundo" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
 
     </a>
-    Ejercicio 01
+    Documentación Proyecto Android - Hola Mundo
   </label>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -228,7 +360,7 @@
       
         
 
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
   
   
   
@@ -237,14 +369,191 @@
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      Table of contents
+      Tabla de contenidos
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#indice" class="md-nav__link">
+  <a href="#objetivos-de-la-documentacion" class="md-nav__link">
     <span class="md-ellipsis">
-      Indice
+      Objetivos de la Documentación
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#que-es-una-aplicacion-hola-mundo" class="md-nav__link">
+    <span class="md-ellipsis">
+      ¿Qué es una Aplicación "Hola Mundo"?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#contenido-de-la-documentacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      Contenido de la Documentación
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Contenido de la Documentación">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#secciones-principales" class="md-nav__link">
+    <span class="md-ellipsis">
+      Secciones Principales
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#navegacion-rapida" class="md-nav__link">
+    <span class="md-ellipsis">
+      Navegación Rápida
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#herramientas-necesarias" class="md-nav__link">
+    <span class="md-ellipsis">
+      Herramientas Necesarias
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Herramientas Necesarias">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#software-requerido" class="md-nav__link">
+    <span class="md-ellipsis">
+      Software Requerido
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#conocimientos-previos" class="md-nav__link">
+    <span class="md-ellipsis">
+      Conocimientos Previos
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comenzando" class="md-nav__link">
+    <span class="md-ellipsis">
+      Comenzando
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Comenzando">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#paso-1-configuracion-del-entorno" class="md-nav__link">
+    <span class="md-ellipsis">
+      Paso 1: Configuración del Entorno
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#paso-2-crear-el-proyecto" class="md-nav__link">
+    <span class="md-ellipsis">
+      Paso 2: Crear el Proyecto
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#paso-3-explorar-la-documentacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      Paso 3: Explorar la Documentación
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#recursos-adicionales" class="md-nav__link">
+    <span class="md-ellipsis">
+      Recursos Adicionales
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Recursos Adicionales">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#enlaces-utiles" class="md-nav__link">
+    <span class="md-ellipsis">
+      Enlaces Útiles
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#comunidad-y-soporte" class="md-nav__link">
+    <span class="md-ellipsis">
+      Comunidad y Soporte
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#caracteristicas-de-esta-documentacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      Características de esta Documentación
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sobre-el-diseno" class="md-nav__link">
+    <span class="md-ellipsis">
+      Sobre el Diseño
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#contribuciones" class="md-nav__link">
+    <span class="md-ellipsis">
+      Contribuciones
     </span>
   </a>
   
@@ -270,7 +579,7 @@
   
   
   <span class="md-ellipsis">
-    Introducción
+    Estructura del Proyecto
     
   </span>
   
@@ -337,7 +646,7 @@
                   <div class="md-sidebar__inner">
                     
 
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
   
   
   
@@ -346,14 +655,191 @@
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      Table of contents
+      Tabla de contenidos
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#indice" class="md-nav__link">
+  <a href="#objetivos-de-la-documentacion" class="md-nav__link">
     <span class="md-ellipsis">
-      Indice
+      Objetivos de la Documentación
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#que-es-una-aplicacion-hola-mundo" class="md-nav__link">
+    <span class="md-ellipsis">
+      ¿Qué es una Aplicación "Hola Mundo"?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#contenido-de-la-documentacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      Contenido de la Documentación
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Contenido de la Documentación">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#secciones-principales" class="md-nav__link">
+    <span class="md-ellipsis">
+      Secciones Principales
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#navegacion-rapida" class="md-nav__link">
+    <span class="md-ellipsis">
+      Navegación Rápida
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#herramientas-necesarias" class="md-nav__link">
+    <span class="md-ellipsis">
+      Herramientas Necesarias
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Herramientas Necesarias">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#software-requerido" class="md-nav__link">
+    <span class="md-ellipsis">
+      Software Requerido
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#conocimientos-previos" class="md-nav__link">
+    <span class="md-ellipsis">
+      Conocimientos Previos
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comenzando" class="md-nav__link">
+    <span class="md-ellipsis">
+      Comenzando
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Comenzando">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#paso-1-configuracion-del-entorno" class="md-nav__link">
+    <span class="md-ellipsis">
+      Paso 1: Configuración del Entorno
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#paso-2-crear-el-proyecto" class="md-nav__link">
+    <span class="md-ellipsis">
+      Paso 2: Crear el Proyecto
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#paso-3-explorar-la-documentacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      Paso 3: Explorar la Documentación
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#recursos-adicionales" class="md-nav__link">
+    <span class="md-ellipsis">
+      Recursos Adicionales
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Recursos Adicionales">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#enlaces-utiles" class="md-nav__link">
+    <span class="md-ellipsis">
+      Enlaces Útiles
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#comunidad-y-soporte" class="md-nav__link">
+    <span class="md-ellipsis">
+      Comunidad y Soporte
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#caracteristicas-de-esta-documentacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      Características de esta Documentación
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sobre-el-diseno" class="md-nav__link">
+    <span class="md-ellipsis">
+      Sobre el Diseño
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#contribuciones" class="md-nav__link">
+    <span class="md-ellipsis">
+      Contribuciones
     </span>
   </a>
   
@@ -375,14 +861,158 @@
 
 
 
-<h1 id="ejercicio-1">Ejercicio 1</h1>
-<p><img alt="cabecera" src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.androidauthority.com%2Fwp-content%2Fuploads%2F2019%2F08%2FNew-Android-Logo-evolution.gif&amp;f=1&amp;nofb=1&amp;ipt=61aa70494ae6efdb8ff0382fe15cd24c1b1192b9408f5124e3ae05fb0bb80f93" /></p>
-<h2 id="indice">Indice</h2>
+<h1 id="documentacion-proyecto-android-hola-mundo">Documentación Proyecto Android - Hola Mundo<a class="headerlink" href="#documentacion-proyecto-android-hola-mundo" title="Permanent link">&para;</a></h1>
+<p><img alt="Android Development" src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.androidauthority.com%2Fwp-content%2Fuploads%2F2019%2F08%2FNew-Android-Logo-evolution.gif&amp;f=1&amp;nofb=1&amp;ipt=61aa70494ae6efdb8ff0382fe15cd24c1b1192b9408f5124e3ae05fb0bb80f93" /></p>
+<p>Bienvenido a la <strong>documentación completa</strong> de un proyecto Android <em>"Hola Mundo"</em> desarrollado en <strong>Kotlin</strong>. Esta guía te llevará paso a paso por todos los componentes esenciales de una aplicación Android básica.</p>
+<h2 id="objetivos-de-la-documentacion">Objetivos de la Documentación<a class="headerlink" href="#objetivos-de-la-documentacion" title="Permanent link">&para;</a></h2>
+<p>Esta documentación tiene como objetivo explicar de manera <strong><em>clara</em></strong> y <strong><em>detallada</em></strong>:</p>
+<ul>
+<li>La <strong>estructura</strong> de un proyecto Android</li>
+<li>Los <strong>scripts de Gradle</strong> y su configuración</li>
+<li>La <strong>gestión de recursos</strong> y assets</li>
+<li>Las <strong>mejores prácticas</strong> de desarrollo</li>
+</ul>
+<h2 id="que-es-una-aplicacion-hola-mundo">¿Qué es una Aplicación "Hola Mundo"?<a class="headerlink" href="#que-es-una-aplicacion-hola-mundo" title="Permanent link">&para;</a></h2>
+<p>Una aplicación "Hola Mundo" es el <strong>primer paso</strong> en el desarrollo de cualquier plataforma. En Android, esta aplicación simple nos permite entender:</p>
 <ol>
-<li><a href="graddle/">Graddle</a></li>
-<li><a href="android/">Android</a></li>
-<li><a href="recursos/">Recursos</a></li>
+<li><strong>Estructura básica</strong> del proyecto</li>
+<li><strong>Configuración inicial</strong> necesaria</li>
+<li><strong>Flujo de desarrollo</strong> estándar</li>
+<li><strong>Herramientas fundamentales</strong></li>
 </ol>
+<h2 id="contenido-de-la-documentacion">Contenido de la Documentación<a class="headerlink" href="#contenido-de-la-documentacion" title="Permanent link">&para;</a></h2>
+<h3 id="secciones-principales">Secciones Principales<a class="headerlink" href="#secciones-principales" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Sección</th>
+<th>Descripción</th>
+<th>Nivel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="android/"><strong>Estructura del Proyecto</strong></a></td>
+<td>Organización de archivos y directorios</td>
+<td>Básico</td>
+</tr>
+<tr>
+<td><a href="graddle/"><strong>Sistema Gradle</strong></a></td>
+<td>Configuración y scripts de construcción</td>
+<td>Intermedio</td>
+</tr>
+<tr>
+<td><a href="recursos/"><strong>Recursos y Assets</strong></a></td>
+<td>Gestión de recursos de la aplicación</td>
+<td>Básico</td>
+</tr>
+</tbody>
+</table>
+<h3 id="navegacion-rapida">Navegación Rápida<a class="headerlink" href="#navegacion-rapida" title="Permanent link">&para;</a></h3>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">Para Principiantes</label><label for="__tabbed_1_2">Para Desarrolladores Experimentados</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<p>Si eres <strong>nuevo en Android</strong>, te recomendamos seguir este orden:</p>
+<ol>
+<li><a href="android/">Estructura del Proyecto</a> - Comprende la organización básica</li>
+<li><a href="recursos/">Recursos y Assets</a> - Aprende a gestionar recursos</li>
+<li><a href="graddle/">Sistema Gradle</a> - Domina la configuración avanzada</li>
+</ol>
+</div>
+<div class="tabbed-block">
+<p>Si ya tienes experiencia, puedes ir directamente a:</p>
+<ul>
+<li><a href="graddle/">Sistema Gradle</a> para configuraciones avanzadas</li>
+<li><a href="recursos/">Recursos y Assets</a> para optimización de recursos</li>
+</ul>
+</div>
+</div>
+</div>
+<h2 id="herramientas-necesarias">Herramientas Necesarias<a class="headerlink" href="#herramientas-necesarias" title="Permanent link">&para;</a></h2>
+<p>Para seguir esta documentación necesitarás:</p>
+<h3 id="software-requerido">Software Requerido<a class="headerlink" href="#software-requerido" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Android Studio</strong> (versión más reciente)</li>
+<li><strong>JDK 8</strong> o superior</li>
+<li><strong>SDK de Android</strong> (API 24 o superior)</li>
+<li><strong>Git</strong> para control de versiones</li>
+</ul>
+<h3 id="conocimientos-previos">Conocimientos Previos<a class="headerlink" href="#conocimientos-previos" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Conceptos básicos de <strong>programación</strong></li>
+<li>Familiaridad con <strong>Kotlin</strong> (recomendado)</li>
+<li>Conocimientos básicos de <strong>XML</strong></li>
+</ul>
+<h2 id="comenzando">Comenzando<a class="headerlink" href="#comenzando" title="Permanent link">&para;</a></h2>
+<h3 id="paso-1-configuracion-del-entorno">Paso 1: Configuración del Entorno<a class="headerlink" href="#paso-1-configuracion-del-entorno" title="Permanent link">&para;</a></h3>
+<p>Antes de crear tu primera aplicación Android, asegúrate de tener configurado correctamente tu entorno de desarrollo. Puedes seguir la <a href="https://developer.android.com/studio/install">guía oficial de Android</a> para instalar Android Studio.</p>
+<h3 id="paso-2-crear-el-proyecto">Paso 2: Crear el Proyecto<a class="headerlink" href="#paso-2-crear-el-proyecto" title="Permanent link">&para;</a></h3>
+<pre class="highlight"><code class="language-kotlin">// Ejemplo de MainActivity básica
+class MainActivity : AppCompatActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_main)
+
+        // Tu código aquí
+        println("¡Hola Mundo desde Android!")
+    }
+}</code></pre>
+<h3 id="paso-3-explorar-la-documentacion">Paso 3: Explorar la Documentación<a class="headerlink" href="#paso-3-explorar-la-documentacion" title="Permanent link">&para;</a></h3>
+<p>Navega por las diferentes secciones usando el menú lateral o los enlaces directos arriba.</p>
+<h2 id="recursos-adicionales">Recursos Adicionales<a class="headerlink" href="#recursos-adicionales" title="Permanent link">&para;</a></h2>
+<h3 id="enlaces-utiles">Enlaces Útiles<a class="headerlink" href="#enlaces-utiles" title="Permanent link">&para;</a></h3>
+<p>Para complementar esta documentación, consulta estos recursos oficiales:</p>
+<ul>
+<li><a href="https://developer.android.com/docs">Documentación oficial de Android</a></li>
+<li><a href="https://kotlinlang.org/docs/home.html">Guías de Kotlin</a></li>
+<li><a href="https://material.io/design">Material Design Guidelines</a></li>
+<li><a href="https://developer.android.com/jetpack">Android Jetpack</a></li>
+</ul>
+<h3 id="comunidad-y-soporte">Comunidad y Soporte<a class="headerlink" href="#comunidad-y-soporte" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Stack Overflow</strong> - Para preguntas específicas</li>
+<li><strong>Reddit r/androiddev</strong> - Comunidad de desarrolladores</li>
+<li><strong>Android Developers Blog</strong> - Noticias y actualizaciones</li>
+</ul>
+<h2 id="caracteristicas-de-esta-documentacion">Características de esta Documentación<a class="headerlink" href="#caracteristicas-de-esta-documentacion" title="Permanent link">&para;</a></h2>
+<p>Esta documentación ha sido creada siguiendo las mejores prácticas:</p>
+<div class="admonition info">
+<p class="admonition-title">Características Principales</p>
+<ul>
+<li><strong>Ejemplos prácticos</strong> de código</li>
+<li><strong>Imágenes explicativas</strong> para mayor claridad</li>
+<li><strong>Enlaces externos</strong> a recursos oficiales</li>
+<li><strong>Formato responsive</strong> para diferentes dispositivos</li>
+<li><strong>Búsqueda integrada</strong> para encontrar contenido rápidamente</li>
+</ul>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Consejo</p>
+<p>Utiliza la función de búsqueda (Ctrl+K) para encontrar rápidamente cualquier tema específico en la documentación.</p>
+</div>
+<h2 id="sobre-el-diseno">Sobre el Diseño<a class="headerlink" href="#sobre-el-diseno" title="Permanent link">&para;</a></h2>
+<p>Esta documentación utiliza <strong>MkDocs Material</strong> con las siguientes características:</p>
+<ul>
+<li><strong>Tema responsive</strong> que se adapta a cualquier dispositivo</li>
+<li><strong>Modo oscuro/claro</strong> configurable</li>
+<li><strong>Sintaxis highlighting</strong> para código</li>
+<li><strong>Navegación intuitiva</strong> con pestañas y secciones</li>
+<li><strong>Iconos Material Design</strong> para mejor UX</li>
+</ul>
+<h2 id="contribuciones">Contribuciones<a class="headerlink" href="#contribuciones" title="Permanent link">&para;</a></h2>
+<p>Si encuentras errores o quieres sugerir mejoras:</p>
+<ol>
+<li><strong>Revisa</strong> el contenido cuidadosamente</li>
+<li><strong>Identifica</strong> el problema o mejora</li>
+<li><strong>Propón</strong> una solución clara</li>
+<li><strong>Documenta</strong> los cambios necesarios</li>
+</ol>
+<hr />
+<div class="admonition success">
+<p class="admonition-title">¡Empezamos!</p>
+<p>Ahora que tienes una visión general, <strong>¡comienza tu viaje en el desarrollo Android!</strong> Dirígete a la <a href="android/">Estructura del Proyecto</a> para empezar con los fundamentos.</p>
+</div>
+<p><em>Última actualización: Septiembre 2024</em></p>
 
 
 
@@ -400,8 +1030,16 @@
             </div>
           
           
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Volver al principio
+</button>
         
       </main>
       
@@ -431,7 +1069,7 @@
     
     
       
-      <script id="__config" type="application/json">{"base": ".", "features": [], "search": "assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"base": ".", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "search.highlight", "search.share", "content.code.copy", "content.code.select", "content.code.annotate", "content.tabs.link"], "search": "assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
     
     
       <script src="assets/javascripts/bundle.56ea9cef.min.js"></script>

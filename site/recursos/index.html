@@ -1,11 +1,15 @@
 
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="es" class="no-js">
   <head>
     
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
+        <meta name="description" content="Documentación completa de un proyecto Android básico en Kotlin">
+      
+      
+        <meta name="author" content="Estudiante PMDM">
       
       
       
@@ -18,11 +22,14 @@
     
     
       
-        <title>Recursos y Assets - Ejercicio 01</title>
+        <title>Recursos y Assets - Documentación Proyecto Android - Hola Mundo</title>
       
     
     
       <link rel="stylesheet" href="../assets/stylesheets/main.342714a4.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
       
       
 
@@ -36,8 +43,8 @@
         
         
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
-        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CFira+Code:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Fira Code"}</style>
       
     
     
@@ -51,7 +58,14 @@
   </head>
   
   
-    <body dir="ltr">
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="orange">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
@@ -60,8 +74,8 @@
     <div data-md-component="skip">
       
         
-        <a href="#recursos-y-assets" class="md-skip">
-          Skip to content
+        <a href="#recursos-y-assets-en-android" class="md-skip">
+          Saltar a contenido
         </a>
       
     </div>
@@ -72,11 +86,9 @@
     
       
 
-  
-
-<header class="md-header md-header--shadow" data-md-component="header">
-  <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href=".." title="Ejercicio 01" class="md-header__button md-logo" aria-label="Ejercicio 01" data-md-component="logo">
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href=".." title="Documentación Proyecto Android - Hola Mundo" class="md-header__button md-logo" aria-label="Documentación Proyecto Android - Hola Mundo" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -90,7 +102,7 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            Ejercicio 01
+            Documentación Proyecto Android - Hola Mundo
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -102,6 +114,32 @@
         </div>
       </div>
     </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="orange"  aria-label="Cambiar a modo oscuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo oscuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="orange"  aria-label="Cambiar a modo claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
     
     
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
@@ -118,16 +156,21 @@
   <label class="md-search__overlay" for="__search"></label>
   <div class="md-search__inner" role="search">
     <form class="md-search__form" name="search">
-      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
       <label class="md-search__icon md-icon" for="__search">
         
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
         
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
       </label>
-      <nav class="md-search__options" aria-label="Search">
+      <nav class="md-search__options" aria-label="Buscar">
         
-        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Compartir" aria-label="Compartir" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
           
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
         </button>
@@ -138,7 +181,7 @@
       <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
         <div class="md-search-result" data-md-component="search-result">
           <div class="md-search-result__meta">
-            Initializing search
+            Inicializando búsqueda
           </div>
           <ol class="md-search-result__list" role="presentation"></ol>
         </div>
@@ -158,6 +201,93 @@
       
         
           
+            
+<nav class="md-tabs" aria-label="Pestañas" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Inicio
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../android/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Estructura del Proyecto
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../graddle/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Sistema Gradle
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    <li class="md-tabs__item md-tabs__item--active">
+      <a href="./" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Recursos y Assets
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
         
       
       <main class="md-main" data-md-component="main">
@@ -171,16 +301,18 @@
                     
 
 
+  
 
-<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navegación" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href=".." title="Ejercicio 01" class="md-nav__button md-logo" aria-label="Ejercicio 01" data-md-component="logo">
+    <a href=".." title="Documentación Proyecto Android - Hola Mundo" class="md-nav__button md-logo" aria-label="Documentación Proyecto Android - Hola Mundo" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
 
     </a>
-    Ejercicio 01
+    Documentación Proyecto Android - Hola Mundo
   </label>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -219,7 +351,7 @@
   
   
   <span class="md-ellipsis">
-    Introducción
+    Estructura del Proyecto
     
   </span>
   
@@ -267,6 +399,19 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    Recursos y Assets
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -278,6 +423,349 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-que-son-los-recursos" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. ¿Qué son los Recursos?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-estructura-del-directorio-res" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. Estructura del Directorio res/
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-tipos-de-recursos-principales" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Tipos de Recursos Principales
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Tipos de Recursos Principales">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-string-resources-valuesstringsxml" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.1 String Resources (values/strings.xml)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3.1 String Resources (values/strings.xml)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#uso-en-kotlin" class="md-nav__link">
+    <span class="md-ellipsis">
+      Uso en Kotlin:
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-color-resources-valuescolorsxml" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.2 Color Resources (values/colors.xml)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-dimension-resources-valuesdimensxml" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.3 Dimension Resources (values/dimens.xml)
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-drawable-resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Drawable Resources
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Drawable Resources">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-tipos-de-drawables" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.1 Tipos de Drawables
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-vector-drawables" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.2 Vector Drawables
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43-shape-drawables" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.3 Shape Drawables
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-layout-resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Layout Resources
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Layout Resources">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-layout-basico-para-hola-mundo" class="md-nav__link">
+    <span class="md-ellipsis">
+      5.1 Layout Básico para "Hola Mundo"
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-configuracion-para-diferentes-dispositivos" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Configuración para Diferentes Dispositivos
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Configuración para Diferentes Dispositivos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-densidades-de-pantalla" class="md-nav__link">
+    <span class="md-ellipsis">
+      6.1 Densidades de Pantalla
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62-orientaciones" class="md-nav__link">
+    <span class="md-ellipsis">
+      6.2 Orientaciones
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63-tamanos-de-pantalla" class="md-nav__link">
+    <span class="md-ellipsis">
+      6.3 Tamaños de Pantalla
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-assets-vs-resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. Assets vs Resources
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Assets vs Resources">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#71-diferencias-principales" class="md-nav__link">
+    <span class="md-ellipsis">
+      7.1 Diferencias Principales
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#72-cuando-usar-assets" class="md-nav__link">
+    <span class="md-ellipsis">
+      7.2 Cuándo Usar Assets
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-buenas-practicas" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Buenas Prácticas
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Buenas Prácticas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#81-nomenclatura-de-recursos" class="md-nav__link">
+    <span class="md-ellipsis">
+      8.1 Nomenclatura de Recursos
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#82-optimizacion-de-recursos" class="md-nav__link">
+    <span class="md-ellipsis">
+      8.2 Optimización de Recursos
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#83-localizacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      8.3 Localización
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-herramientas-utiles" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. Herramientas Útiles
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. Herramientas Útiles">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#91-android-asset-studio" class="md-nav__link">
+    <span class="md-ellipsis">
+      9.1 Android Asset Studio
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#92-vector-asset-studio" class="md-nav__link">
+    <span class="md-ellipsis">
+      9.2 Vector Asset Studio
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-ejemplo-completo-hola-mundo" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. Ejemplo Completo: "Hola Mundo"
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10. Ejemplo Completo: &#34;Hola Mundo&#34;">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#101-estructura-de-recursos-completa" class="md-nav__link">
+    <span class="md-ellipsis">
+      10.1 Estructura de Recursos Completa
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-enlaces-de-referencia" class="md-nav__link">
+    <span class="md-ellipsis">
+      11. Enlaces de Referencia
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -296,12 +784,344 @@
                   <div class="md-sidebar__inner">
                     
 
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
   
   
   
     
   
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-que-son-los-recursos" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. ¿Qué son los Recursos?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-estructura-del-directorio-res" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. Estructura del Directorio res/
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-tipos-de-recursos-principales" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Tipos de Recursos Principales
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Tipos de Recursos Principales">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-string-resources-valuesstringsxml" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.1 String Resources (values/strings.xml)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3.1 String Resources (values/strings.xml)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#uso-en-kotlin" class="md-nav__link">
+    <span class="md-ellipsis">
+      Uso en Kotlin:
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-color-resources-valuescolorsxml" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.2 Color Resources (values/colors.xml)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-dimension-resources-valuesdimensxml" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.3 Dimension Resources (values/dimens.xml)
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-drawable-resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Drawable Resources
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Drawable Resources">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-tipos-de-drawables" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.1 Tipos de Drawables
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-vector-drawables" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.2 Vector Drawables
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43-shape-drawables" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.3 Shape Drawables
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-layout-resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Layout Resources
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Layout Resources">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-layout-basico-para-hola-mundo" class="md-nav__link">
+    <span class="md-ellipsis">
+      5.1 Layout Básico para "Hola Mundo"
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-configuracion-para-diferentes-dispositivos" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Configuración para Diferentes Dispositivos
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Configuración para Diferentes Dispositivos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-densidades-de-pantalla" class="md-nav__link">
+    <span class="md-ellipsis">
+      6.1 Densidades de Pantalla
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62-orientaciones" class="md-nav__link">
+    <span class="md-ellipsis">
+      6.2 Orientaciones
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63-tamanos-de-pantalla" class="md-nav__link">
+    <span class="md-ellipsis">
+      6.3 Tamaños de Pantalla
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-assets-vs-resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. Assets vs Resources
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Assets vs Resources">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#71-diferencias-principales" class="md-nav__link">
+    <span class="md-ellipsis">
+      7.1 Diferencias Principales
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#72-cuando-usar-assets" class="md-nav__link">
+    <span class="md-ellipsis">
+      7.2 Cuándo Usar Assets
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-buenas-practicas" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Buenas Prácticas
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Buenas Prácticas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#81-nomenclatura-de-recursos" class="md-nav__link">
+    <span class="md-ellipsis">
+      8.1 Nomenclatura de Recursos
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#82-optimizacion-de-recursos" class="md-nav__link">
+    <span class="md-ellipsis">
+      8.2 Optimización de Recursos
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#83-localizacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      8.3 Localización
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-herramientas-utiles" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. Herramientas Útiles
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. Herramientas Útiles">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#91-android-asset-studio" class="md-nav__link">
+    <span class="md-ellipsis">
+      9.1 Android Asset Studio
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#92-vector-asset-studio" class="md-nav__link">
+    <span class="md-ellipsis">
+      9.2 Vector Asset Studio
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-ejemplo-completo-hola-mundo" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. Ejemplo Completo: "Hola Mundo"
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10. Ejemplo Completo: &#34;Hola Mundo&#34;">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#101-estructura-de-recursos-completa" class="md-nav__link">
+    <span class="md-ellipsis">
+      10.1 Estructura de Recursos Completa
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-enlaces-de-referencia" class="md-nav__link">
+    <span class="md-ellipsis">
+      11. Enlaces de Referencia
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -317,7 +1137,400 @@
 
 
 
-<h1 id="recursos-y-assets">Recursos y Assets</h1>
+<h1 id="recursos-y-assets-en-android">Recursos y Assets en Android<a class="headerlink" href="#recursos-y-assets-en-android" title="Permanent link">&para;</a></h1>
+<p><img alt="Android Resources" src="https://developer.android.com/static/images/guide/topics/resources/resources_2x.png" /></p>
+<p>Los <strong>recursos</strong> son elementos externos al código que utiliza tu aplicación, como imágenes, layouts, strings y colores. Android proporciona un sistema robusto para gestionar estos recursos de manera <strong><em>eficiente</em></strong> y <strong><em>organizada</em></strong>.</p>
+<h2 id="1-que-son-los-recursos">1. ¿Qué son los Recursos?<a class="headerlink" href="#1-que-son-los-recursos" title="Permanent link">&para;</a></h2>
+<p>Los recursos en Android son archivos y valores que se almacenan por separado del código de la aplicación. Esto permite:</p>
+<ul>
+<li><strong>Localización</strong> fácil para diferentes idiomas</li>
+<li><strong>Adaptación</strong> a diferentes tamaños de pantalla</li>
+<li><strong>Mantenimiento</strong> simplificado del código</li>
+<li><strong>Reutilización</strong> de elementos comunes</li>
+</ul>
+<h2 id="2-estructura-del-directorio-res">2. Estructura del Directorio <code>res/</code><a class="headerlink" href="#2-estructura-del-directorio-res" title="Permanent link">&para;</a></h2>
+<p>El directorio <code>res/</code> contiene todos los recursos de la aplicación organizados en subdirectorios específicos:</p>
+<pre class="highlight"><code>res/
+├── drawable/          # Imágenes y gráficos vectoriales
+├── drawable-hdpi/     # Imágenes para alta densidad
+├── drawable-mdpi/     # Imágenes para densidad media
+├── drawable-xhdpi/    # Imágenes para extra alta densidad
+├── drawable-xxhdpi/   # Imágenes para extra extra alta densidad
+├── layout/            # Archivos XML de diseño
+├── layout-land/       # Layouts para orientación horizontal
+├── mipmap/            # Iconos de la aplicación
+├── values/            # Valores como strings, colores, dimensiones
+├── values-es/         # Valores en español
+├── values-night/      # Valores para modo oscuro
+├── raw/               # Archivos raw (audio, video, etc.)
+└── xml/               # Archivos XML arbitrarios</code></pre>
+<h2 id="3-tipos-de-recursos-principales">3. Tipos de Recursos Principales<a class="headerlink" href="#3-tipos-de-recursos-principales" title="Permanent link">&para;</a></h2>
+<h3 id="31-string-resources-valuesstringsxml">3.1 String Resources (<code>values/strings.xml</code>)<a class="headerlink" href="#31-string-resources-valuesstringsxml" title="Permanent link">&para;</a></h3>
+<p>Los strings externalizados facilitan la <strong>localización</strong> y el <strong>mantenimiento</strong>:</p>
+<pre class="highlight"><code class="language-xml">&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;resources&gt;
+    &lt;!-- Strings básicos --&gt;
+    &lt;string name="app_name"&gt;Hola Mundo&lt;/string&gt;
+    &lt;string name="hello_world"&gt;¡Hola Mundo!&lt;/string&gt;
+    &lt;string name="welcome_message"&gt;Bienvenido a nuestra aplicación&lt;/string&gt;
+
+    &lt;!-- Strings con formato --&gt;
+    &lt;string name="welcome_user"&gt;Hola, %1$s! Tienes %2$d mensajes nuevos&lt;/string&gt;
+
+    &lt;!-- Plurales --&gt;
+    &lt;plurals name="message_count"&gt;
+        &lt;item quantity="zero"&gt;No tienes mensajes&lt;/item&gt;
+        &lt;item quantity="one"&gt;Tienes un mensaje&lt;/item&gt;
+        &lt;item quantity="other"&gt;Tienes %d mensajes&lt;/item&gt;
+    &lt;/plurals&gt;
+
+    &lt;!-- Arrays de strings --&gt;
+    &lt;string-array name="planets_array"&gt;
+        &lt;item&gt;Mercurio&lt;/item&gt;
+        &lt;item&gt;Venus&lt;/item&gt;
+        &lt;item&gt;Tierra&lt;/item&gt;
+        &lt;item&gt;Marte&lt;/item&gt;
+    &lt;/string-array&gt;
+&lt;/resources&gt;</code></pre>
+<h4 id="uso-en-kotlin">Uso en Kotlin:<a class="headerlink" href="#uso-en-kotlin" title="Permanent link">&para;</a></h4>
+<pre class="highlight"><code class="language-kotlin">// String simple
+val appName = getString(R.string.app_name)
+
+// String con formato
+val welcomeMsg = getString(R.string.welcome_user, "Juan", 5)
+
+// Array de strings
+val planets = resources.getStringArray(R.array.planets_array)</code></pre>
+<h3 id="32-color-resources-valuescolorsxml">3.2 Color Resources (<code>values/colors.xml</code>)<a class="headerlink" href="#32-color-resources-valuescolorsxml" title="Permanent link">&para;</a></h3>
+<p>Define una paleta de colores consistente para toda la aplicación:</p>
+<pre class="highlight"><code class="language-xml">&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;resources&gt;
+    &lt;!-- Colores primarios --&gt;
+    &lt;color name="primary"&gt;#6200EE&lt;/color&gt;
+    &lt;color name="primary_variant"&gt;#3700B3&lt;/color&gt;
+    &lt;color name="secondary"&gt;#03DAC6&lt;/color&gt;
+    &lt;color name="secondary_variant"&gt;#018786&lt;/color&gt;
+
+    &lt;!-- Colores de superficie --&gt;
+    &lt;color name="background"&gt;#FFFFFF&lt;/color&gt;
+    &lt;color name="surface"&gt;#FFFFFF&lt;/color&gt;
+    &lt;color name="error"&gt;#B00020&lt;/color&gt;
+
+    &lt;!-- Colores de texto --&gt;
+    &lt;color name="on_primary"&gt;#FFFFFF&lt;/color&gt;
+    &lt;color name="on_secondary"&gt;#000000&lt;/color&gt;
+    &lt;color name="on_background"&gt;#000000&lt;/color&gt;
+    &lt;color name="on_surface"&gt;#000000&lt;/color&gt;
+    &lt;color name="on_error"&gt;#FFFFFF&lt;/color&gt;
+
+    &lt;!-- Colores personalizados --&gt;
+    &lt;color name="success_green"&gt;#4CAF50&lt;/color&gt;
+    &lt;color name="warning_orange"&gt;#FF9800&lt;/color&gt;
+    &lt;color name="info_blue"&gt;#2196F3&lt;/color&gt;
+&lt;/resources&gt;</code></pre>
+<h3 id="33-dimension-resources-valuesdimensxml">3.3 Dimension Resources (<code>values/dimens.xml</code>)<a class="headerlink" href="#33-dimension-resources-valuesdimensxml" title="Permanent link">&para;</a></h3>
+<p>Centraliza las dimensiones para mantener consistencia visual:</p>
+<pre class="highlight"><code class="language-xml">&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;resources&gt;
+    &lt;!-- Márgenes estándar --&gt;
+    &lt;dimen name="margin_small"&gt;8dp&lt;/dimen&gt;
+    &lt;dimen name="margin_medium"&gt;16dp&lt;/dimen&gt;
+    &lt;dimen name="margin_large"&gt;24dp&lt;/dimen&gt;
+    &lt;dimen name="margin_xlarge"&gt;32dp&lt;/dimen&gt;
+
+    &lt;!-- Padding estándar --&gt;
+    &lt;dimen name="padding_small"&gt;4dp&lt;/dimen&gt;
+    &lt;dimen name="padding_medium"&gt;8dp&lt;/dimen&gt;
+    &lt;dimen name="padding_large"&gt;16dp&lt;/dimen&gt;
+
+    &lt;!-- Tamaños de texto --&gt;
+    &lt;dimen name="text_size_small"&gt;12sp&lt;/dimen&gt;
+    &lt;dimen name="text_size_medium"&gt;16sp&lt;/dimen&gt;
+    &lt;dimen name="text_size_large"&gt;20sp&lt;/dimen&gt;
+    &lt;dimen name="text_size_xlarge"&gt;24sp&lt;/dimen&gt;
+
+    &lt;!-- Elevaciones --&gt;
+    &lt;dimen name="elevation_card"&gt;4dp&lt;/dimen&gt;
+    &lt;dimen name="elevation_fab"&gt;8dp&lt;/dimen&gt;
+&lt;/resources&gt;</code></pre>
+<h2 id="4-drawable-resources">4. Drawable Resources<a class="headerlink" href="#4-drawable-resources" title="Permanent link">&para;</a></h2>
+<h3 id="41-tipos-de-drawables">4.1 Tipos de Drawables<a class="headerlink" href="#41-tipos-de-drawables" title="Permanent link">&para;</a></h3>
+<p>Android soporta varios tipos de recursos gráficos:</p>
+<table>
+<thead>
+<tr>
+<th>Tipo</th>
+<th>Extensión</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Bitmap</strong></td>
+<td><code>.png</code>, <code>.jpg</code>, <code>.gif</code></td>
+<td>Imágenes rasterizadas</td>
+</tr>
+<tr>
+<td><strong>Vector</strong></td>
+<td><code>.xml</code></td>
+<td>Gráficos vectoriales escalables</td>
+</tr>
+<tr>
+<td><strong>Shape</strong></td>
+<td><code>.xml</code></td>
+<td>Formas geométricas definidas por código</td>
+</tr>
+<tr>
+<td><strong>Layer List</strong></td>
+<td><code>.xml</code></td>
+<td>Combinación de múltiples drawables</td>
+</tr>
+<tr>
+<td><strong>State List</strong></td>
+<td><code>.xml</code></td>
+<td>Drawables que cambian según el estado</td>
+</tr>
+</tbody>
+</table>
+<h3 id="42-vector-drawables">4.2 Vector Drawables<a class="headerlink" href="#42-vector-drawables" title="Permanent link">&para;</a></h3>
+<p>Los <strong>vector drawables</strong> son ideales para iconos y gráficos simples:</p>
+<pre class="highlight"><code class="language-xml">&lt;!-- res/drawable/ic_heart.xml --&gt;
+&lt;vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorOnSurface"&gt;
+
+    &lt;path
+        android:fillColor="@android:color/white"
+        android:pathData="M12,21.35l-1.45,-1.32C5.4,15.36 2,12.28 2,8.5 2,5.42 4.42,3 7.5,3c1.74,0 3.41,0.81 4.5,2.09C13.09,3.81 14.76,3 16.5,3 19.58,3 22,5.42 22,8.5c0,3.78 -3.4,6.86 -8.55,11.54L12,21.35z"/&gt;
+&lt;/vector&gt;</code></pre>
+<h3 id="43-shape-drawables">4.3 Shape Drawables<a class="headerlink" href="#43-shape-drawables" title="Permanent link">&para;</a></h3>
+<p>Crea formas personalizadas sin necesidad de imágenes:</p>
+<pre class="highlight"><code class="language-xml">&lt;!-- res/drawable/rounded_button.xml --&gt;
+&lt;shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle"&gt;
+
+    &lt;solid android:color="@color/primary" /&gt;
+
+    &lt;corners android:radius="8dp" /&gt;
+
+    &lt;stroke
+        android:width="2dp"
+        android:color="@color/primary_variant" /&gt;
+
+    &lt;padding
+        android:left="16dp"
+        android:top="8dp"
+        android:right="16dp"
+        android:bottom="8dp" /&gt;
+&lt;/shape&gt;</code></pre>
+<h2 id="5-layout-resources">5. Layout Resources<a class="headerlink" href="#5-layout-resources" title="Permanent link">&para;</a></h2>
+<h3 id="51-layout-basico-para-hola-mundo">5.1 Layout Básico para "Hola Mundo"<a class="headerlink" href="#51-layout-basico-para-hola-mundo" title="Permanent link">&para;</a></h3>
+<pre class="highlight"><code class="language-xml">&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;androidx.constraintlayout.widget.ConstraintLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    tools:context=".MainActivity"&gt;
+
+    &lt;ImageView
+        android:id="@+id/logo"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@drawable/ic_android"
+        android:contentDescription="@string/app_logo_description"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="@dimen/margin_xlarge" /&gt;
+
+    &lt;TextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/hello_world"
+        android:textSize="@dimen/text_size_xlarge"
+        android:textColor="@color/on_background"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/logo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="@dimen/margin_large" /&gt;
+
+    &lt;Button
+        android:id="@+id/button_hello"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/button_say_hello"
+        android:background="@drawable/rounded_button"
+        app:layout_constraintTop_toBottomOf="@id/title"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="@dimen/margin_medium" /&gt;
+
+&lt;/androidx.constraintlayout.widget.ConstraintLayout&gt;</code></pre>
+<h2 id="6-configuracion-para-diferentes-dispositivos">6. Configuración para Diferentes Dispositivos<a class="headerlink" href="#6-configuracion-para-diferentes-dispositivos" title="Permanent link">&para;</a></h2>
+<h3 id="61-densidades-de-pantalla">6.1 Densidades de Pantalla<a class="headerlink" href="#61-densidades-de-pantalla" title="Permanent link">&para;</a></h3>
+<p>Android maneja automáticamente diferentes densidades usando calificadores:</p>
+<ul>
+<li><strong><code>mdpi</code></strong> (160 dpi) - Densidad media</li>
+<li><strong><code>hdpi</code></strong> (240 dpi) - Alta densidad  </li>
+<li><strong><code>xhdpi</code></strong> (320 dpi) - Extra alta densidad</li>
+<li><strong><code>xxhdpi</code></strong> (480 dpi) - Extra extra alta densidad</li>
+<li><strong><code>xxxhdpi</code></strong> (640 dpi) - Extra extra extra alta densidad</li>
+</ul>
+<h3 id="62-orientaciones">6.2 Orientaciones<a class="headerlink" href="#62-orientaciones" title="Permanent link">&para;</a></h3>
+<pre class="highlight"><code>res/
+├── layout/
+│   └── activity_main.xml          # Layout por defecto (vertical)
+└── layout-land/
+    └── activity_main.xml          # Layout para horizontal</code></pre>
+<h3 id="63-tamanos-de-pantalla">6.3 Tamaños de Pantalla<a class="headerlink" href="#63-tamanos-de-pantalla" title="Permanent link">&para;</a></h3>
+<pre class="highlight"><code>res/
+├── values/
+│   └── dimens.xml                 # Dimensiones por defecto
+├── values-sw600dp/
+│   └── dimens.xml                 # Tablets (ancho mínimo 600dp)
+└── values-sw720dp/
+    └── dimens.xml                 # Tablets grandes (ancho mínimo 720dp)</code></pre>
+<h2 id="7-assets-vs-resources">7. Assets vs Resources<a class="headerlink" href="#7-assets-vs-resources" title="Permanent link">&para;</a></h2>
+<h3 id="71-diferencias-principales">7.1 Diferencias Principales<a class="headerlink" href="#71-diferencias-principales" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th><strong>Resources (<code>res/</code>)</strong></th>
+<th><strong>Assets (<code>assets/</code>)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Acceso</strong></td>
+<td>A través de <code>R.id</code></td>
+<td>Por nombre de archivo</td>
+</tr>
+<tr>
+<td><strong>Compilación</strong></td>
+<td>Compilados y optimizados</td>
+<td>Sin procesar</td>
+</tr>
+<tr>
+<td><strong>Localización</strong></td>
+<td>Soportada automáticamente</td>
+<td>Manual</td>
+</tr>
+<tr>
+<td><strong>Uso típico</strong></td>
+<td>UI, strings, imágenes</td>
+<td>Archivos de datos, fuentes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="72-cuando-usar-assets">7.2 Cuándo Usar Assets<a class="headerlink" href="#72-cuando-usar-assets" title="Permanent link">&para;</a></h3>
+<p>Los <strong>assets</strong> son útiles para:</p>
+<ul>
+<li>Archivos de <strong>base de datos</strong> preempaquetados</li>
+<li><strong>Fuentes personalizadas</strong></li>
+<li>Archivos de <strong>configuración JSON</strong></li>
+<li><strong>Documentación</strong> o archivos de ayuda</li>
+</ul>
+<pre class="highlight"><code class="language-kotlin">// Leer archivo desde assets
+val inputStream = assets.open("config.json")
+val jsonString = inputStream.bufferedReader().use { it.readText() }</code></pre>
+<h2 id="8-buenas-practicas">8. Buenas Prácticas<a class="headerlink" href="#8-buenas-practicas" title="Permanent link">&para;</a></h2>
+<h3 id="81-nomenclatura-de-recursos">8.1 Nomenclatura de Recursos<a class="headerlink" href="#81-nomenclatura-de-recursos" title="Permanent link">&para;</a></h3>
+<p>Sigue estas convenciones para mantener el código organizado:</p>
+<pre class="highlight"><code>// Drawables
+ic_*          # Iconos (ic_home, ic_settings)
+bg_*          # Backgrounds (bg_gradient, bg_card)
+img_*         # Imágenes (img_banner, img_profile)
+
+// Layouts
+activity_*    # Layouts de actividades
+fragment_*    # Layouts de fragmentos
+item_*        # Layouts de elementos de lista
+dialog_*      # Layouts de diálogos
+
+// IDs
+btn_*         # Botones (btn_submit, btn_cancel)
+tv_*          # TextViews (tv_title, tv_description)
+et_*          # EditTexts (et_username, et_password)</code></pre>
+<h3 id="82-optimizacion-de-recursos">8.2 Optimización de Recursos<a class="headerlink" href="#82-optimizacion-de-recursos" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Usa vector drawables</strong> para iconos simples</li>
+<li><strong>Comprime imágenes</strong> antes de incluirlas</li>
+<li><strong>Evita recursos duplicados</strong> entre densidades</li>
+<li><strong>Utiliza WebP</strong> para imágenes complejas</li>
+</ol>
+<h3 id="83-localizacion">8.3 Localización<a class="headerlink" href="#83-localizacion" title="Permanent link">&para;</a></h3>
+<p>Para soportar múltiples idiomas:</p>
+<pre class="highlight"><code>res/
+├── values/
+│   └── strings.xml           # Español (por defecto)
+├── values-en/
+│   └── strings.xml           # Inglés
+├── values-fr/
+│   └── strings.xml           # Francés
+└── values-de/
+    └── strings.xml           # Alemán</code></pre>
+<h2 id="9-herramientas-utiles">9. Herramientas Útiles<a class="headerlink" href="#9-herramientas-utiles" title="Permanent link">&para;</a></h2>
+<h3 id="91-android-asset-studio">9.1 Android Asset Studio<a class="headerlink" href="#91-android-asset-studio" title="Permanent link">&para;</a></h3>
+<p><a href="https://romannurik.github.io/AndroidAssetStudio/">Android Asset Studio</a> es una herramienta online para generar:</p>
+<ul>
+<li><strong>Iconos de aplicación</strong> en todas las densidades</li>
+<li><strong>Iconos de notificación</strong></li>
+<li><strong>Iconos de acción</strong></li>
+<li><strong>Formas personalizadas</strong></li>
+</ul>
+<h3 id="92-vector-asset-studio">9.2 Vector Asset Studio<a class="headerlink" href="#92-vector-asset-studio" title="Permanent link">&para;</a></h3>
+<p>Integrado en Android Studio para convertir:</p>
+<ul>
+<li><strong>Archivos SVG</strong> a vector drawables</li>
+<li><strong>Iconos de Material Design</strong></li>
+<li><strong>Iconos personalizados</strong></li>
+</ul>
+<h2 id="10-ejemplo-completo-hola-mundo">10. Ejemplo Completo: "Hola Mundo"<a class="headerlink" href="#10-ejemplo-completo-hola-mundo" title="Permanent link">&para;</a></h2>
+<h3 id="101-estructura-de-recursos-completa">10.1 Estructura de Recursos Completa<a class="headerlink" href="#101-estructura-de-recursos-completa" title="Permanent link">&para;</a></h3>
+<pre class="highlight"><code>res/
+├── drawable/
+│   ├── ic_android.xml
+│   ├── bg_gradient.xml
+│   └── rounded_button.xml
+├── layout/
+│   └── activity_main.xml
+├── mipmap-*/
+│   └── ic_launcher.png
+└── values/
+    ├── strings.xml
+    ├── colors.xml
+    ├── dimens.xml
+    └── styles.xml</code></pre>
+<div class="admonition success">
+<p class="admonition-title">Resultado Final</p>
+<p>Con esta estructura de recursos, nuestra aplicación "Hola Mundo" tendrá:</p>
+<ul>
+<li><strong>Interfaz consistente</strong> y profesional</li>
+<li><strong>Soporte para localización</strong></li>
+<li><strong>Adaptación automática</strong> a diferentes dispositivos</li>
+<li><strong>Código mantenible</strong> y escalable</li>
+</ul>
+</div>
+<h2 id="11-enlaces-de-referencia">11. Enlaces de Referencia<a class="headerlink" href="#11-enlaces-de-referencia" title="Permanent link">&para;</a></h2>
+<p>Para profundizar en la gestión de recursos Android:</p>
+<ul>
+<li><a href="https://developer.android.com/guide/topics/resources/providing-resources">App Resources Overview</a></li>
+<li><a href="https://developer.android.com/guide/topics/resources/available-resources">Resource Types</a></li>
+<li><a href="https://developer.android.com/training/multiscreen/screensizes">Supporting Different Screen Sizes</a></li>
+</ul>
+<div class="admonition tip">
+<p class="admonition-title">Consejo Final</p>
+<p>Siempre <strong>externaliza</strong> strings, colores y dimensiones en archivos de recursos. Esto no solo mejora la organización del código, sino que también facilita enormemente el <strong>mantenimiento</strong> y la <strong>localización</strong> de tu aplicación.</p>
+</div>
 
 
 
@@ -335,8 +1548,16 @@
             </div>
           
           
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Volver al principio
+</button>
         
       </main>
       
@@ -366,7 +1587,7 @@
     
     
       
-      <script id="__config" type="application/json">{"base": "..", "features": [], "search": "../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "search.highlight", "search.share", "content.code.copy", "content.code.select", "content.code.annotate", "content.tabs.link"], "search": "../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
     
     
       <script src="../assets/javascripts/bundle.56ea9cef.min.js"></script>

@@ -1,11 +1,15 @@
 
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="es" class="no-js">
   <head>
     
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
+        <meta name="description" content="Documentación completa de un proyecto Android básico en Kotlin">
+      
+      
+        <meta name="author" content="Estudiante PMDM">
       
       
       
@@ -20,11 +24,14 @@
     
     
       
-        <title>Sistema Gradle - Ejercicio 01</title>
+        <title>Sistema Gradle - Documentación Proyecto Android - Hola Mundo</title>
       
     
     
       <link rel="stylesheet" href="../assets/stylesheets/main.342714a4.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
       
       
 
@@ -38,8 +45,8 @@
         
         
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
-        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CFira+Code:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Fira Code"}</style>
       
     
     
@@ -53,7 +60,14 @@
   </head>
   
   
-    <body dir="ltr">
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="orange">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
@@ -62,8 +76,8 @@
     <div data-md-component="skip">
       
         
-        <a href="#graddle" class="md-skip">
-          Skip to content
+        <a href="#sistema-gradle-en-android" class="md-skip">
+          Saltar a contenido
         </a>
       
     </div>
@@ -74,11 +88,9 @@
     
       
 
-  
-
-<header class="md-header md-header--shadow" data-md-component="header">
-  <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href=".." title="Ejercicio 01" class="md-header__button md-logo" aria-label="Ejercicio 01" data-md-component="logo">
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href=".." title="Documentación Proyecto Android - Hola Mundo" class="md-header__button md-logo" aria-label="Documentación Proyecto Android - Hola Mundo" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -92,7 +104,7 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            Ejercicio 01
+            Documentación Proyecto Android - Hola Mundo
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -104,6 +116,32 @@
         </div>
       </div>
     </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="orange"  aria-label="Cambiar a modo oscuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo oscuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="orange"  aria-label="Cambiar a modo claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
     
     
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
@@ -120,16 +158,21 @@
   <label class="md-search__overlay" for="__search"></label>
   <div class="md-search__inner" role="search">
     <form class="md-search__form" name="search">
-      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
       <label class="md-search__icon md-icon" for="__search">
         
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
         
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
       </label>
-      <nav class="md-search__options" aria-label="Search">
+      <nav class="md-search__options" aria-label="Buscar">
         
-        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Compartir" aria-label="Compartir" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
           
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
         </button>
@@ -140,7 +183,7 @@
       <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
         <div class="md-search-result" data-md-component="search-result">
           <div class="md-search-result__meta">
-            Initializing search
+            Inicializando búsqueda
           </div>
           <ol class="md-search-result__list" role="presentation"></ol>
         </div>
@@ -160,6 +203,93 @@
       
         
           
+            
+<nav class="md-tabs" aria-label="Pestañas" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Inicio
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../android/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Estructura del Proyecto
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    <li class="md-tabs__item md-tabs__item--active">
+      <a href="./" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Sistema Gradle
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../recursos/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Recursos y Assets
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
         
       
       <main class="md-main" data-md-component="main">
@@ -173,16 +303,18 @@
                     
 
 
+  
 
-<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navegación" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href=".." title="Ejercicio 01" class="md-nav__button md-logo" aria-label="Ejercicio 01" data-md-component="logo">
+    <a href=".." title="Documentación Proyecto Android - Hola Mundo" class="md-nav__button md-logo" aria-label="Documentación Proyecto Android - Hola Mundo" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
 
     </a>
-    Ejercicio 01
+    Documentación Proyecto Android - Hola Mundo
   </label>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -221,7 +353,7 @@
   
   
   <span class="md-ellipsis">
-    Introducción
+    Estructura del Proyecto
     
   </span>
   
@@ -247,6 +379,19 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    Sistema Gradle
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -258,6 +403,286 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-que-es-gradle" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. ¿Qué es Gradle?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-estructura-de-archivos-gradle" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. Estructura de Archivos Gradle
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Estructura de Archivos Gradle">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-archivos-principales" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.1 Archivos Principales
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-buildgradle-project-level" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. build.gradle (Project Level)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. build.gradle (Project Level)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-componentes-clave" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.1 Componentes Clave
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-buildgradle-module-app" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. build.gradle (Module: app)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. build.gradle (Module: app)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-configuracion-android" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.1 Configuración Android
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4.1 Configuración Android">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#versiones-de-sdk" class="md-nav__link">
+    <span class="md-ellipsis">
+      Versiones de SDK
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#build-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      Build Types
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-gestion-de-dependencias" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Gestión de Dependencias
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Gestión de Dependencias">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-tipos-de-dependencias" class="md-nav__link">
+    <span class="md-ellipsis">
+      5.1 Tipos de Dependencias
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52-librerias-comunes-para-hola-mundo" class="md-nav__link">
+    <span class="md-ellipsis">
+      5.2 Librerías Comunes para "Hola Mundo"
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-gradle-wrapper" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Gradle Wrapper
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Gradle Wrapper">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-gradle-wrapperproperties" class="md-nav__link">
+    <span class="md-ellipsis">
+      6.1 gradle-wrapper.properties
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62-comandos-utiles" class="md-nav__link">
+    <span class="md-ellipsis">
+      6.2 Comandos Útiles
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-configuracion-avanzada" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. Configuración Avanzada
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Configuración Avanzada">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#71-product-flavors" class="md-nav__link">
+    <span class="md-ellipsis">
+      7.1 Product Flavors
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#72-signing-config" class="md-nav__link">
+    <span class="md-ellipsis">
+      7.2 Signing Config
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-optimizacion-y-proguard" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Optimización y ProGuard
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Optimización y ProGuard">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#81-beneficios-de-proguard" class="md-nav__link">
+    <span class="md-ellipsis">
+      8.1 Beneficios de ProGuard
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-troubleshooting-comun" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. Troubleshooting Común
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. Troubleshooting Común">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#91-problemas-frecuentes" class="md-nav__link">
+    <span class="md-ellipsis">
+      9.1 Problemas Frecuentes
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-enlaces-de-referencia" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. Enlaces de Referencia
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -298,12 +723,281 @@
                   <div class="md-sidebar__inner">
                     
 
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
   
   
   
     
   
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-que-es-gradle" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. ¿Qué es Gradle?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-estructura-de-archivos-gradle" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. Estructura de Archivos Gradle
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Estructura de Archivos Gradle">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-archivos-principales" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.1 Archivos Principales
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-buildgradle-project-level" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. build.gradle (Project Level)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. build.gradle (Project Level)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-componentes-clave" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.1 Componentes Clave
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-buildgradle-module-app" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. build.gradle (Module: app)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. build.gradle (Module: app)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-configuracion-android" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.1 Configuración Android
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4.1 Configuración Android">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#versiones-de-sdk" class="md-nav__link">
+    <span class="md-ellipsis">
+      Versiones de SDK
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#build-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      Build Types
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-gestion-de-dependencias" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Gestión de Dependencias
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Gestión de Dependencias">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-tipos-de-dependencias" class="md-nav__link">
+    <span class="md-ellipsis">
+      5.1 Tipos de Dependencias
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52-librerias-comunes-para-hola-mundo" class="md-nav__link">
+    <span class="md-ellipsis">
+      5.2 Librerías Comunes para "Hola Mundo"
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-gradle-wrapper" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Gradle Wrapper
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Gradle Wrapper">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-gradle-wrapperproperties" class="md-nav__link">
+    <span class="md-ellipsis">
+      6.1 gradle-wrapper.properties
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62-comandos-utiles" class="md-nav__link">
+    <span class="md-ellipsis">
+      6.2 Comandos Útiles
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-configuracion-avanzada" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. Configuración Avanzada
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Configuración Avanzada">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#71-product-flavors" class="md-nav__link">
+    <span class="md-ellipsis">
+      7.1 Product Flavors
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#72-signing-config" class="md-nav__link">
+    <span class="md-ellipsis">
+      7.2 Signing Config
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-optimizacion-y-proguard" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Optimización y ProGuard
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Optimización y ProGuard">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#81-beneficios-de-proguard" class="md-nav__link">
+    <span class="md-ellipsis">
+      8.1 Beneficios de ProGuard
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-troubleshooting-comun" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. Troubleshooting Común
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. Troubleshooting Común">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#91-problemas-frecuentes" class="md-nav__link">
+    <span class="md-ellipsis">
+      9.1 Problemas Frecuentes
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-enlaces-de-referencia" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. Enlaces de Referencia
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -319,8 +1013,301 @@
 
 
 
-<h1 id="graddle">Graddle</h1>
-<p>Android studio utiliza gradle para compilar y construir los proyectos.</p>
+<h1 id="sistema-gradle-en-android">Sistema Gradle en Android<a class="headerlink" href="#sistema-gradle-en-android" title="Permanent link">&para;</a></h1>
+<p><img alt="Gradle Logo" src="https://gradle.org/images/gradle-knowledge-graph-logo.png" /></p>
+<p><strong>Gradle</strong> es el sistema de construcción (<em>build system</em>) oficial para Android. Se encarga de <strong><em>compilar</em></strong>, <strong><em>empaquetar</em></strong> y <strong><em>gestionar las dependencias</em></strong> de nuestro proyecto Android.</p>
+<h2 id="1-que-es-gradle">1. ¿Qué es Gradle?<a class="headerlink" href="#1-que-es-gradle" title="Permanent link">&para;</a></h2>
+<p>Gradle es una herramienta de automatización de construcción que:</p>
+<ul>
+<li><strong>Compila</strong> el código fuente Kotlin/Java</li>
+<li><strong>Gestiona dependencias</strong> externas</li>
+<li><strong>Empaqueta</strong> la aplicación en formato APK/AAB</li>
+<li><strong>Ejecuta pruebas</strong> automatizadas</li>
+<li><strong>Optimiza</strong> el código para producción</li>
+</ul>
+<h2 id="2-estructura-de-archivos-gradle">2. Estructura de Archivos Gradle<a class="headerlink" href="#2-estructura-de-archivos-gradle" title="Permanent link">&para;</a></h2>
+<p>Un proyecto Android típico contiene varios archivos de configuración Gradle:</p>
+<h3 id="21-archivos-principales">2.1 Archivos Principales<a class="headerlink" href="#21-archivos-principales" title="Permanent link">&para;</a></h3>
+<pre class="highlight"><code>proyecto/
+├── build.gradle (Project)
+├── settings.gradle
+├── gradle.properties
+├── gradlew
+├── gradlew.bat
+├── gradle/
+│   └── wrapper/
+│       ├── gradle-wrapper.jar
+│       └── gradle-wrapper.properties
+└── app/
+    └── build.gradle (Module: app)</code></pre>
+<h2 id="3-buildgradle-project-level">3. build.gradle (Project Level)<a class="headerlink" href="#3-buildgradle-project-level" title="Permanent link">&para;</a></h2>
+<p>Este archivo configura las opciones <strong>globales</strong> del proyecto:</p>
+<pre class="highlight"><code class="language-gradle">// Top-level build file where you can add configuration options common to all sub-projects/modules.
+buildscript {
+    ext.kotlin_version = "1.8.20"
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath "com.android.tools.build:gradle:8.0.2"
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
+
+        // NOTE: Do not place your application dependencies here; they belong
+        // in the individual module build.gradle files
+    }
+}
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}</code></pre>
+<h3 id="31-componentes-clave">3.1 Componentes Clave<a class="headerlink" href="#31-componentes-clave" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Sección</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong><code>buildscript</code></strong></td>
+<td>Configuración para el proceso de construcción</td>
+</tr>
+<tr>
+<td><strong><code>repositories</code></strong></td>
+<td>Repositorios donde buscar dependencias</td>
+</tr>
+<tr>
+<td><strong><code>dependencies</code></strong></td>
+<td>Plugins y herramientas de construcción</td>
+</tr>
+<tr>
+<td><strong><code>allprojects</code></strong></td>
+<td>Configuración aplicada a todos los módulos</td>
+</tr>
+</tbody>
+</table>
+<h2 id="4-buildgradle-module-app">4. build.gradle (Module: app)<a class="headerlink" href="#4-buildgradle-module-app" title="Permanent link">&para;</a></h2>
+<p>Este es el archivo <strong><em>más importante</em></strong> para nuestra aplicación:</p>
+<pre class="highlight"><code class="language-gradle">plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.ejemplo.holamundo'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.ejemplo.holamundo"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        debug {
+            debuggable true
+            applicationIdSuffix ".debug"
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+        jvmTarget = '1.8'
+    }
+}
+
+dependencies {
+    implementation 'androidx.core:core-ktx:1.10.1'
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.9.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+}</code></pre>
+<h3 id="41-configuracion-android">4.1 Configuración Android<a class="headerlink" href="#41-configuracion-android" title="Permanent link">&para;</a></h3>
+<h4 id="versiones-de-sdk">Versiones de SDK<a class="headerlink" href="#versiones-de-sdk" title="Permanent link">&para;</a></h4>
+<ul>
+<li><strong><code>compileSdk</code></strong>: Versión del SDK para compilar (última disponible)</li>
+<li><strong><code>minSdk</code></strong>: Versión mínima de Android soportada</li>
+<li><strong><code>targetSdk</code></strong>: Versión objetivo para optimizaciones</li>
+</ul>
+<h4 id="build-types">Build Types<a class="headerlink" href="#build-types" title="Permanent link">&para;</a></h4>
+<p>Los <em>build types</em> definen diferentes configuraciones de construcción:</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">Release</label><label for="__tabbed_1_2">Debug</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<pre class="highlight"><code class="language-gradle">release {
+    minifyEnabled true
+    proguardFiles getDefaultProguardFile('proguard-android-optimize.txt')
+    signingConfig signingConfigs.release
+}</code></pre>
+</div>
+<div class="tabbed-block">
+<pre class="highlight"><code class="language-gradle">debug {
+    debuggable true
+    applicationIdSuffix ".debug"
+    versionNameSuffix "-DEBUG"
+}</code></pre>
+</div>
+</div>
+</div>
+<h2 id="5-gestion-de-dependencias">5. Gestión de Dependencias<a class="headerlink" href="#5-gestion-de-dependencias" title="Permanent link">&para;</a></h2>
+<h3 id="51-tipos-de-dependencias">5.1 Tipos de Dependencias<a class="headerlink" href="#51-tipos-de-dependencias" title="Permanent link">&para;</a></h3>
+<p>Gradle maneja diferentes tipos de dependencias:</p>
+<pre class="highlight"><code class="language-gradle">dependencies {
+    // Dependencias de implementación (incluidas en el APK)
+    implementation 'androidx.core:core-ktx:1.10.1'
+
+    // Dependencias de API (expuestas a otros módulos)
+    api 'com.squareup.retrofit2:retrofit:2.9.0'
+
+    // Dependencias de compilación únicamente
+    compileOnly 'javax.annotation:javax.annotation-api:1.3.2'
+
+    // Dependencias de runtime únicamente
+    runtimeOnly 'com.h2database:h2:2.1.214'
+
+    // Dependencias para pruebas unitarias
+    testImplementation 'junit:junit:4.13.2'
+
+    // Dependencias para pruebas de instrumentación
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+}</code></pre>
+<h3 id="52-librerias-comunes-para-hola-mundo">5.2 Librerías Comunes para "Hola Mundo"<a class="headerlink" href="#52-librerias-comunes-para-hola-mundo" title="Permanent link">&para;</a></h3>
+<p>Para un proyecto básico, estas son las dependencias <strong>esenciales</strong>:</p>
+<ol>
+<li><strong>AndroidX Core KTX</strong> - Extensiones de Kotlin para Android</li>
+<li><strong>AppCompat</strong> - Compatibilidad con versiones anteriores</li>
+<li><strong>Material Design</strong> - Componentes de interfaz moderna</li>
+<li><strong>ConstraintLayout</strong> - Layout flexible y eficiente</li>
+</ol>
+<h2 id="6-gradle-wrapper">6. Gradle Wrapper<a class="headerlink" href="#6-gradle-wrapper" title="Permanent link">&para;</a></h2>
+<p>El <strong>Gradle Wrapper</strong> garantiza que todos los desarrolladores usen la misma versión de Gradle:</p>
+<h3 id="61-gradle-wrapperproperties">6.1 gradle-wrapper.properties<a class="headerlink" href="#61-gradle-wrapperproperties" title="Permanent link">&para;</a></h3>
+<pre class="highlight"><code class="language-properties">distributionBase=GRADLE_USER_HOME
+distributionPath=wrapper/dists
+distributionUrl=https\://services.gradle.org/distributions/gradle-8.0-bin.zip
+zipStoreBase=GRADLE_USER_HOME
+zipStorePath=wrapper/dists</code></pre>
+<h3 id="62-comandos-utiles">6.2 Comandos Útiles<a class="headerlink" href="#62-comandos-utiles" title="Permanent link">&para;</a></h3>
+<pre class="highlight"><code class="language-bash"># Compilar el proyecto
+./gradlew build
+
+# Instalar en dispositivo conectado
+./gradlew installDebug
+
+# Ejecutar pruebas
+./gradlew test
+
+# Limpiar archivos de construcción
+./gradlew clean
+
+# Ver dependencias
+./gradlew dependencies</code></pre>
+<h2 id="7-configuracion-avanzada">7. Configuración Avanzada<a class="headerlink" href="#7-configuracion-avanzada" title="Permanent link">&para;</a></h2>
+<h3 id="71-product-flavors">7.1 Product Flavors<a class="headerlink" href="#71-product-flavors" title="Permanent link">&para;</a></h3>
+<p>Los <em>product flavors</em> permiten crear diferentes versiones de la app:</p>
+<pre class="highlight"><code class="language-gradle">android {
+    flavorDimensions "version"
+
+    productFlavors {
+        free {
+            dimension "version"
+            applicationIdSuffix ".free"
+            versionNameSuffix "-free"
+        }
+
+        premium {
+            dimension "version"
+            applicationIdSuffix ".premium"
+            versionNameSuffix "-premium"
+        }
+    }
+}</code></pre>
+<h3 id="72-signing-config">7.2 Signing Config<a class="headerlink" href="#72-signing-config" title="Permanent link">&para;</a></h3>
+<p>Configuración para firmar la aplicación:</p>
+<pre class="highlight"><code class="language-gradle">android {
+    signingConfigs {
+        release {
+            keyAlias 'my-key-alias'
+            keyPassword 'my-key-password'
+            storeFile file('my-release-key.keystore')
+            storePassword 'my-keystore-password'
+        }
+    }
+}</code></pre>
+<h2 id="8-optimizacion-y-proguard">8. Optimización y ProGuard<a class="headerlink" href="#8-optimizacion-y-proguard" title="Permanent link">&para;</a></h2>
+<p><strong>ProGuard</strong> optimiza y ofusca el código para producción:</p>
+<pre class="highlight"><code class="language-gradle">android {
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+}</code></pre>
+<h3 id="81-beneficios-de-proguard">8.1 Beneficios de ProGuard<a class="headerlink" href="#81-beneficios-de-proguard" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Reduce el tamaño</strong> del APK</li>
+<li><strong>Ofusca el código</strong> para mayor seguridad</li>
+<li><strong>Elimina código no utilizado</strong></li>
+<li><strong>Optimiza el rendimiento</strong></li>
+</ul>
+<h2 id="9-troubleshooting-comun">9. Troubleshooting Común<a class="headerlink" href="#9-troubleshooting-comun" title="Permanent link">&para;</a></h2>
+<h3 id="91-problemas-frecuentes">9.1 Problemas Frecuentes<a class="headerlink" href="#91-problemas-frecuentes" title="Permanent link">&para;</a></h3>
+<div class="admonition warning">
+<p class="admonition-title">Error de Sincronización</p>
+<p>Si Gradle no sincroniza correctamente:</p>
+<ol>
+<li><strong>File → Invalidate Caches and Restart</strong></li>
+<li>Verificar conexión a internet</li>
+<li>Limpiar proyecto: <code>./gradlew clean</code></li>
+</ol>
+</div>
+<div class="admonition error">
+<p class="admonition-title">Dependencias Conflictivas</p>
+<p>Para resolver conflictos de versiones:
+<pre class="highlight"><code class="language-gradle">configurations.all {
+    resolutionStrategy {
+        force 'com.android.support:support-annotations:28.0.0'
+    }
+}</code></pre></p>
+</div>
+<h2 id="10-enlaces-de-referencia">10. Enlaces de Referencia<a class="headerlink" href="#10-enlaces-de-referencia" title="Permanent link">&para;</a></h2>
+<p>Para más información sobre Gradle en Android:</p>
+<ul>
+<li><a href="https://docs.gradle.org/current/userguide/userguide.html">Gradle User Manual</a></li>
+<li><a href="https://developer.android.com/studio/build">Android Gradle Plugin User Guide</a></li>
+<li><a href="https://docs.gradle.org/current/dsl/">Gradle Build Language Reference</a></li>
+</ul>
+<div class="admonition tip">
+<p class="admonition-title">Consejo Pro</p>
+<p>Utiliza siempre el <strong>Gradle Wrapper</strong> (<code>./gradlew</code>) en lugar de una instalación global de Gradle. Esto garantiza consistencia entre diferentes entornos de desarrollo.</p>
+</div>
 
 
 
@@ -338,8 +1325,16 @@
             </div>
           
           
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Volver al principio
+</button>
         
       </main>
       
@@ -369,7 +1364,7 @@
     
     
       
-      <script id="__config" type="application/json">{"base": "..", "features": [], "search": "../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "search.highlight", "search.share", "content.code.copy", "content.code.select", "content.code.annotate", "content.tabs.link"], "search": "../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
     
     
       <script src="../assets/javascripts/bundle.56ea9cef.min.js"></script>
